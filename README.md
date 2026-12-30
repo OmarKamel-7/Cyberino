@@ -9,6 +9,9 @@
 
 
 
+# what is unique about cyberino that it is made in 48 hours onlyyyy!!!!!
+
+
 BOM:
 
 esp32wroom
