@@ -1,10 +1,11 @@
 # CYBERINO:
 
-## 2.4GHZ DEDICATED CYBERDECK + NFC
+## 2.4GHZ DEDICATED CYBERDECK + NFC 
 
 
 <img width="500" height="350" alt="746779693_1996340757677217_3893139298974123519_n" src="https://github.com/user-attachments/assets/8f9d270c-ad08-4170-bce7-e9efb6b99fc3" />
 
+<img width="600" height="800" alt="image" src="https://github.com/user-attachments/assets/0023f4be-1b1f-4300-ac67-71620d087dee" />
 
 
 
